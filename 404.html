@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Madho Shaw</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F3F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>
+(function (d, w) {
+  var r = d.documentElement, t = null;
+  try { t = localStorage.getItem("theme"); } catch (e) {}
+  if (t !== "light" && t !== "dark") t = w.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  r.dataset.theme = t;
+  r.classList.add("js");
+})(document, window);
+</script>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="home" href="/"><span class="name">Madho Shaw</span><span class="tile" aria-hidden="true">MS</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="/#projects">Projects</a>
+      <a href="/#cv">CV</a>
+      <a href="/#now">Now</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <a class="cvdl" href="/assets/Madho_Shaw_CV.pdf"><span class="long">Download CV (PDF)</span><span class="short" aria-hidden="true">CV (PDF)</span></a>
+    <button class="theme" type="button" aria-label="Switch theme">
+      <svg class="sun" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"><circle cx="8" cy="8" r="2.75"/><path d="M8 1.5v1.25M8 13.25v1.25M1.5 8h1.25M13.25 8h1.25M3.4 3.4l.9.9M11.7 11.7l.9.9M3.4 12.6l.9-.9M11.7 4.3l.9-.9"/></svg>
+      <svg class="moon" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round"><path d="M13.5 9.9A5.75 5.75 0 0 1 6.1 2.5a5.75 5.75 0 1 0 7.4 7.4Z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <h1>This page isn't here.</h1>
+      <div class="actions">
+        <a class="btn primary" href="/">Home</a>
+        <a class="btn" href="/jsw/">The JSW Steel walkthrough</a>
+        <a class="btn" href="https://madho-shaw.github.io/itni-door/">Itni Door?</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+</body>
+</html>
