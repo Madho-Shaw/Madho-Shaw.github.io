@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://madho-shaw.github.io/sitemap.xml

@@ -1,59 +1,65 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Page not found | Madho Shaw</title>
+<title>Nothing here | Madho Shaw</title>
+<meta name="description" content="This page doesn't exist on my site.">
 <meta name="robots" content="noindex">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F3F3F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#F5F6F7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="/assets/favicon.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<script>
-(function (d, w) {
-  var r = d.documentElement, t = null;
-  try { t = localStorage.getItem("theme"); } catch (e) {}
-  if (t !== "light" && t !== "dark") t = w.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-  r.dataset.theme = t;
-  r.classList.add("js");
-})(document, window);
-</script>
-<link rel="stylesheet" href="/assets/site.css">
-<script src="/assets/site.js" defer></script>
+<link rel="preload" href="/assets/fonts/plex-ddeef197.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=7b4801b5">
+<script>(function(d){d.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.dataset.theme=t;if(sessionStorage.getItem("ce"))d.classList.add("seen")}catch(e){}setTimeout(function(){if(!d.dataset.ce)d.classList.add("seen")},4000);addEventListener("pagereveal",function(e){if(e.viewTransition)d.classList.add("vt")})})(document.documentElement)</script>
+<script src="/assets/site.js?v=ee7a729d" defer onerror="document.documentElement.classList.add('seen')"></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}},{"not":{"href_matches":"/itni-door/*"}},{"not":{"href_matches":"/kaggle-transcriber/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="bar">
-  <div class="wrap">
-    <a class="home" href="/"><span class="name">Madho Shaw</span><span class="tile" aria-hidden="true">MS</span></a>
-    <nav class="nav" aria-label="Sections">
-      <a href="/#projects">Projects</a>
-      <a href="/#cv">CV</a>
-      <a href="/#now">Now</a>
-      <a href="/#contact">Contact</a>
-    </nav>
-    <a class="cvdl" href="/assets/Madho_Shaw_CV.pdf"><span class="long">Download CV (PDF)</span><span class="short" aria-hidden="true">CV (PDF)</span></a>
-    <button class="theme" type="button" aria-label="Switch theme">
-      <svg class="sun" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"><circle cx="8" cy="8" r="2.75"/><path d="M8 1.5v1.25M8 13.25v1.25M1.5 8h1.25M13.25 8h1.25M3.4 3.4l.9.9M11.7 11.7l.9.9M3.4 12.6l.9-.9M11.7 4.3l.9-.9"/></svg>
-      <svg class="moon" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round"><path d="M13.5 9.9A5.75 5.75 0 0 1 6.1 2.5a5.75 5.75 0 1 0 7.4 7.4Z"/></svg>
-    </button>
-  </div>
+<div class="page" id="top">
+<div class="margin-rule" aria-hidden="true"></div>
+<header class="site-head g">
+<a class="home m" href="/">Madho Shaw</a>
+<nav class="nav c" aria-label="Main">
+<a href="/work/" data-t="Work"><span class="w">Work</span></a>
+<a href="/about/" data-t="About"><span class="w">About</span></a>
+<a href="/cv/" data-t="CV"><span class="w">CV</span></a>
+<a href="/contact/" data-t="Contact"><span class="w">Contact</span></a>
+</nav>
 </header>
-
 <main id="main">
-  <section class="hero">
-    <div class="wrap">
-      <h1>This page isn't here.</h1>
-      <div class="actions">
-        <a class="btn primary" href="/">Home</a>
-        <a class="btn" href="/jsw/">The JSW Steel walkthrough</a>
-        <a class="btn" href="https://madho-shaw.github.io/itni-door/">Itni Door?</a>
-      </div>
-    </div>
-  </section>
-</main>
+<div class="head g">
+<div class="c">
+<h1>Nothing here</h1>
+<p class="lede">This page doesn't exist, or it moved when I rebuilt the site in December 2026.</p>
+</div>
+</div>
 
+<div class="block lost">
+<div class="row g"><p class="c"><a href="/">Home</a></p></div>
+<div class="row g"><p class="c"><a href="/work/">Work</a></p></div>
+<div class="row g"><p class="c"><a href="/about/">About</a></p></div>
+<div class="row g"><p class="c"><a href="/cv/">CV</a></p></div>
+<div class="row g"><p class="c"><a href="/contact/">Contact</a></p></div>
+<div class="row g"><p class="c"><a href="/work/jsw-steel/">Should JSW Steel build a ₹26,000&nbsp;crore plant?</a></p></div>
+<div class="row g"><p class="c"><a href="/work/distance-discount/">Itni Door? The distance discount</a></p></div>
+</div>
+</main>
+<footer class="site-foot g">
+<p class="m">Madho Shaw</p>
+<ul class="c inline">
+<li><a href="mailto:ms782@snu.edu.in">ms782@snu.edu.in</a></li>
+<li><a href="https://www.linkedin.com/in/madho-shaw-433198322">LinkedIn</a></li>
+<li><a href="/assets/Madho_Shaw_CV.pdf">CV (PDF)</a></li>
+</ul>
+<div class="f">
+<p>Updated 22&nbsp;Dec 2026</p>
+<p><button class="theme" type="button">Theme: system</button></p>
+</div>
+</footer>
+</div>
 </body>
 </html>

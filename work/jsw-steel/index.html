@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Should JSW Steel build a ₹26,000 crore plant? | Madho Shaw</title>
+<meta name="description" content="Our FAC211 group project, where I built the models: one JSW Steel board decision, followed through earnings quality, investment, financing and governance.">
+<link rel="canonical" href="https://madho-shaw.github.io/work/jsw-steel/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Madho Shaw">
+<meta property="og:title" content="Should JSW Steel build a ₹26,000 crore plant?">
+<meta property="og:description" content="Our FAC211 group project, where I built the models: one JSW Steel board decision, followed through earnings quality, investment, financing and governance.">
+<meta property="og:url" content="https://madho-shaw.github.io/work/jsw-steel/">
+<meta property="og:image" content="https://madho-shaw.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Madho Shaw against a blue sky">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F6F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/plex-ddeef197.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=7b4801b5">
+<script>(function(d){d.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.dataset.theme=t;if(sessionStorage.getItem("ce"))d.classList.add("seen")}catch(e){}setTimeout(function(){if(!d.dataset.ce)d.classList.add("seen")},4000);addEventListener("pagereveal",function(e){if(e.viewTransition)d.classList.add("vt")})})(document.documentElement)</script>
+<script src="/assets/site.js?v=ee7a729d" defer onerror="document.documentElement.classList.add('seen')"></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}},{"not":{"href_matches":"/itni-door/*"}},{"not":{"href_matches":"/kaggle-transcriber/*"}}]},"eagerness":"moderate"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page" id="top">
+<div class="margin-rule" aria-hidden="true"></div>
+<header class="site-head g">
+<a class="home m" href="/">Madho Shaw</a>
+<nav class="nav c" aria-label="Main">
+<a href="/work/" data-t="Work" aria-current="true"><span class="w">Work<span class="nav-mark" aria-hidden="true"></span></span></a>
+<a href="/about/" data-t="About"><span class="w">About</span></a>
+<a href="/cv/" data-t="CV"><span class="w">CV</span></a>
+<a href="/contact/" data-t="Contact"><span class="w">Contact</span></a>
+</nav>
+</header>
+<main id="main">
+<div class="head g">
+<p class="m no-print"><a href="/work/#jsw">All work</a></p>
+<div class="c">
+<p class="kicker small muted">FAC211 Strategic Business Finance, Group&nbsp;10</p>
+<h1>Should JSW Steel build a ₹26,000&nbsp;crore plant?</h1>
+<p class="lede">On 14&nbsp;May 2026 JSW's board approved an expansion at Vijayanagar that adds 5 million tonnes a year. We studied the company around that decision over four graded modules.</p>
+</div>
+</div>
+
+<div class="block">
+<div class="row g total answer"><p class="m">Our answer</p><p class="c"><strong>A conditional go:</strong> build only if EBITDA stays above the break-even of about ₹11,100&nbsp;a tonne, or if the bad case is under 20% likely. At 12% the plant paid. At our final WACC of 13.29%, building it all at once is worth <span class="nw">−₹859&nbsp;crore</span> on our own odds.</p><p class="f"><span class="fig">₹11,100<span class="u"> a tonne</span></span><span class="cap">break-even EBITDA at 13.29%, up from ₹9,994 at 12%</span></p></div>
+<dl class="ledger">
+<div class="row g"><dt class="m">Team</dt><dd class="c">Group&nbsp;10: Abhinaya Arunachalam, Sukriti Gupta, Tanya Bansal, Sanyukta Agarwal and me</dd></div>
+<div class="row g"><dt class="m">My part</dt><dd class="c">I built the models and wrote the analysis.</dd></div>
+<div class="row g"><dt class="m">Course</dt><dd class="c">FAC211 Strategic Business Finance, Prof.&nbsp;Debarati Basu, September to December 2026.</dd></div>
+<div class="row g"><dt class="m">Data</dt><dd class="c">Public filings, exchange disclosures and news to November 2026, and CMIE Prowess IQ. Models in Excel.</dd></div>
+</dl>
+<nav class="row g toc no-print" aria-label="On this page">
+<ol class="c toc-list">
+<li><a href="#m1">Module 1: Is the FY26 profit real?</a></li>
+<li><a href="#m2">Module 2: Is the expansion worth building?</a></li>
+<li><a href="#m3">Module 3: How is the growth plan paid for?</a></li>
+<li><a href="#m4">Module 4: Does promoter control change the cost of capital?</a></li>
+<li><a href="#moved">How our view moved</a></li>
+<li><a href="#bridge">The WACC bridge</a></li>
+</ol>
+</nav>
+</div>
+
+<section class="sec" id="modules" aria-labelledby="m1">
+<div class="sec-head g"><p class="m">Module 1, reporting<br>26&nbsp;Sep 2026</p><h2 class="c" id="m1">Is the FY26 profit real?</h2></div>
+<div class="flow g">
+<p class="c">In March 2026 JSW moved BPSL's steel business into a joint venture with Japan's JFE for ₹29,475&nbsp;crore in cash, and booked a ₹18,051&nbsp;crore gain. We tested whether that profit was economics, measurement error or bias.</p>
+<p class="f"><span class="fig">66%</span><span class="cap">of FY26 profit (₹25,508&nbsp;crore) was one-off</span></p>
+</div>
+<figure class="chart g">
+<figcaption class="w">FY26 profit of ₹25,508&nbsp;crore, split</figcaption>
+<div class="w">
+<div class="split"><span class="pf-1 hl"></span><span class="pf-2"></span></div>
+<p class="split-lab cap"><span>₹16,810&nbsp;crore one-off</span><span>₹8,698&nbsp;crore normalised</span></p>
+</div>
+</figure>
+<div class="flow g with-note">
+<p class="c">Operating cash flow was 2.9 times normalised profit. Net debt to EBITDA was 1.81× by the company's measure, against 2.65× on <span class="nw">Ind-Ra's</span>.<sup class="ref"><a href="#n1" aria-label="Note 1">1</a></sup></p>
+<p class="m note" id="n1"><span class="n">1</span>Of the four defensible measures we worked out, 1.81× is the lowest and 2.65× the highest.</p>
+</div>
+<div class="row g verdict"><p class="m">What we concluded<br>26&nbsp;Sep 2026</p><p class="c">Low risk that the profit is misstated, medium risk that the leverage ratio flatters. No extra discount-rate premium; fix the inputs instead.</p></div>
+</section>
+
+<section class="sec" aria-labelledby="m2">
+<div class="sec-head g"><p class="m">Module 2, investing<br>29&nbsp;Oct 2026</p><h2 class="c" id="m2">Is the expansion worth building?</h2></div>
+<div class="flow g">
+<div class="c">
+<p>The expansion is JVML Phase&nbsp;II, a ₹26,000&nbsp;crore brownfield project at Vijayanagar that adds 5 million tonnes a year (5&nbsp;MTPA). We built a 25-year DCF, a decision tree (all at once, in stages, or not at all) and sensitivity tests.</p>
+<dl class="mini">
+<div><dt>Base-case NPV at 12%</dt><dd>₹1,890&nbsp;crore</dd></div>
+<div><dt>IRR</dt><dd>12.96%, against a 12% hurdle</dd></div>
+<div><dt>Break-even EBITDA</dt><dd>₹9,994&nbsp;a tonne</dd></div>
+</dl>
+<p>A 10% cost overrun wipes out the NPV.</p>
+</div>
+</div>
+<div class="row g verdict"><p class="m">What we concluded<br>29&nbsp;Oct 2026</p><p class="c">Go. Build the full 5&nbsp;MTPA now, not in two phases, and watch the import duty and steel margins.</p></div>
+</section>
+
+<section class="sec" aria-labelledby="m3">
+<div class="sec-head g"><p class="m">Module 3, financing<br>15&nbsp;Nov 2026</p><h2 class="c" id="m3">How is the growth plan paid for?</h2></div>
+<div class="flow g">
+<p class="c">The same board meeting approved ₹14,000&nbsp;crore of new money (₹7,000&nbsp;crore of NCDs with warrants and ₹7,000&nbsp;crore of equity or convertibles), a higher dividend and a promoter-group merger. All of it was to take capacity from 37.9 to 64.8&nbsp;MTPA in five years.</p>
+<p class="f"><span class="fig">2.22×</span><span class="cap">net debt to EBITDA, counting half the joint venture's debt</span></p>
+</div>
+<div class="flow g with-note">
+<p class="c">Counting half of the JSW JFE joint venture's debt<sup class="ref"><a href="#n2" aria-label="Note 2">2</a></sup> takes leverage from 1.81× to 2.22×. The dividend rises from ₹2.80 to ₹7.10 a share, debt-funded at the margin.</p>
+<p class="m note" id="n2"><span class="n">2</span>Half, because the plant is a 50:50 venture with JFE.</p>
+</div>
+<div class="row g verdict"><p class="m">What we concluded<br>15&nbsp;Nov 2026</p><p class="c">The financing fits a high-risk business on two conditions: stage the expansion and keep the equity raise as a standby, and disclose the joint-venture debt and the BMM Ispat valuation to minority shareholders.</p></div>
+</section>
+
+<section class="sec" aria-labelledby="m4">
+<div class="sec-head g"><p class="m">Module 4, governance<br>November 2026</p><h2 class="c" id="m4">Does promoter control change the cost of capital?</h2></div>
+<div class="flow g with-note">
+<p class="c">As of November 2026, one related-party merger, Piombino Steel, had taken effect (31 October), and another, BMM Ispat<sup class="ref"><a href="#n3" aria-label="Note 3">3</a></sup>, was waiting for the shareholder vote. In our reading of the filings, JSW's promoter sits on both sides of each. We compared who owns JSW with who controls it, and priced the governance risk into the cost of equity.</p>
+<p class="m note" id="n3"><span class="n">3</span>Board approval 14&nbsp;May 2026. The public shareholder vote was still pending when we submitted.</p>
+</div>
+<div class="flow g with-note">
+<p class="c">Promoter group: 45.75% of the votes, 0.57% held directly. CMD pay was 645 times the median employee's in FY26.<sup class="ref"><a href="#n4" aria-label="Note 4">4</a></sup></p>
+<p class="m note" id="n4"><span class="n">4</span>From JSW Steel's FY26 annual report.</p>
+</div>
+<div class="row g verdict"><p class="m">What we concluded<br>November 2026</p><p class="c">Governance meets the legal minimum and not much more, so we added 0.75&nbsp;points to the cost of equity.</p></div>
+</section>
+
+<section class="sec" aria-labelledby="moved">
+<div class="sec-head g"><h2 class="c" id="moved">How our view moved</h2></div>
+<div class="flow g">
+<p class="c">Module 2 said build all 5&nbsp;MTPA at once. Module 3 said stage it and keep the equity raise in reserve, and its market weights took the WACC to 12.68%. Module 4 added a 0.75-point governance premium on the cost of equity, which took it to 13.29%.</p>
+<p class="f"><span class="fig">−₹859<span class="u"> crore</span></span><span class="cap">expected NPV of building it all at once at 13.29%</span></p>
+</div>
+<figure class="chart g" id="npv">
+<figcaption class="w">Expected NPV of building it all at once, in ₹ crore, as the WACC rose</figcaption>
+<div class="w">
+<div class="bars bars-npv">
+<div class="bar-row"><span class="bar-lab">At 12%</span><span class="bar-plot"><span class="bar npv-1"></span></span><span class="bar-val">1,569</span></div>
+<div class="bar-row"><span class="bar-lab">At 12.68%</span><span class="bar-plot"><span class="bar npv-2"></span></span><span class="bar-val">218</span></div>
+<div class="bar-row"><span class="bar-lab">At 13.29%</span><span class="bar-plot"><span class="bar npv-3 hl"></span></span><span class="bar-val">−859</span></div>
+</div>
+<p class="cap">On our scenario tree with our own odds (bad 30%, base 50%, good 20%). Only the WACC changes between the bars.</p>
+</div>
+</figure>
+<div class="flow g">
+<div class="c">
+<div class="tbl" role="region" tabindex="0" aria-label="Expected NPV of each choice at each WACC, scrolls sideways">
+<table>
+<caption>Expected NPV in ₹ crore of each choice at each WACC</caption>
+<thead><tr><th scope="col">Choice</th><th scope="col">12%</th><th scope="col">12.68%</th><th scope="col">13.29%</th></tr></thead>
+<tbody>
+<tr><th scope="row">A. All at once</th><td>1,569</td><td>218</td><td>−859</td></tr>
+<tr><th scope="row">B. In stages</th><td>−155</td><td>−833</td><td>−1,358</td></tr>
+<tr><th scope="row">C. Don't build</th><td>0</td><td>0</td><td>0</td></tr>
+<tr class="best"><th scope="row">Best choice</th><td>A</td><td>A, just</td><td>C<sup class="ref"><a href="#n5" aria-label="Table note">*</a></sup></td></tr>
+</tbody>
+</table>
+</div>
+<p class="cap tnote" id="n5"><span class="n">*</span> At 13.29%, building all at once still wins only if the bad case is less than 20% likely (45% at 12%), and the base case needs about ₹11,100 EBITDA a tonne.</p>
+</div>
+</div>
+</section>
+
+<section class="sec bridge" aria-labelledby="bridge">
+<div class="sec-head g"><h2 class="c" id="bridge">The WACC bridge: 11.74% to 13.29%</h2></div>
+<div class="row g"><div class="c"><h3>Module 2, book weights</h3><p>Debt 30% of value, cost of equity 14.2%, cost of debt 6.0% after tax. Module 2 used 12%.</p></div><p class="f"><span class="fv">11.74%</span><span class="cap">WACC on book weights</span></p></div>
+<div class="row g"><p class="m">Module 1</p><div class="c"><h3>Accounting risk</h3><p>The one-off gain is kept out of the cash flows, so it needs no premium.</p></div><p class="f"><span class="fv">11.74%</span><span class="cap">no change</span></p></div>
+<div class="row g"><p class="m">Module 2</p><div class="c"><h3>Business risk</h3><p>Beta 1.1 is in the cost of equity; margin risk is in the scenario tree.</p></div><p class="f"><span class="fv">11.74%</span><span class="cap">already in</span></p></div>
+<div class="row g"><p class="m">Module 3</p><div class="c"><h3>Financial risk</h3><p>Market weights after the deleveraging: debt only 18.5% of value, and equity costs more than debt.</p></div><p class="f"><span class="fv">12.68%</span><span class="cap">up 0.94&nbsp;points</span></p></div>
+<div class="row g total"><p class="m">Module 4</p><div class="c"><h3>Governance risk</h3><p>Board at the legal floor, chairman and MD in one person, control rising through share swaps: 0.75&nbsp;points on the cost of equity, times its 81.5% weight.</p></div><p class="f"><span class="fig">13.29%</span><span class="cap">final WACC, up 0.61&nbsp;points</span></p></div>
+</section>
+
+<section class="sec" aria-labelledby="portfolio">
+<div class="sec-head g"><h2 class="c" id="portfolio">About this work</h2></div>
+<div class="row g"><div class="c">
+<p>The complete 23-page portfolio isn't public.</p>
+<p class="small muted">Student coursework built from JSW Steel's public filings, exchange disclosures and news up to November 2026, with market data from CMIE Prowess. It is not investment advice.</p>
+</div></div>
+</section>
+
+<div class="onward">
+<div class="row g"><p class="c">Email me at <a href="mailto:ms782@snu.edu.in?subject=JSW%20Steel%20project">ms782@snu.edu.in</a> if you want to ask about this project.</p></div>
+<div class="row g"><p class="c nx">Next: <a href="/work/distance-discount/">Itni Door? The distance discount</a></p></div>
+<div class="row g no-print"><ul class="c inline act"><li><a href="/work/#jsw">All work</a></li><li><a href="#top">Back to top</a></li></ul></div>
+</div>
+</main>
+<footer class="site-foot g">
+<p class="m">Madho Shaw</p>
+<ul class="c inline">
+<li><a href="mailto:ms782@snu.edu.in">ms782@snu.edu.in</a></li>
+<li><a href="https://www.linkedin.com/in/madho-shaw-433198322">LinkedIn</a></li>
+<li><a href="/assets/Madho_Shaw_CV.pdf">CV (PDF)</a></li>
+</ul>
+<div class="f">
+<p>Updated 22&nbsp;Dec 2026</p>
+<p><button class="theme" type="button">Theme: system</button></p>
+</div>
+</footer>
+</div>
+</body>
+</html>
