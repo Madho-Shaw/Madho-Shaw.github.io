@@ -1,0 +1,46 @@
+.viz{margin:0;max-inline-size:22rem}
+.viz.big{max-inline-size:36rem}
+.viz figcaption{color:var(--ink);margin-block-end:var(--s3);text-wrap:balance}
+.viz .cap{margin-block-start:var(--s2)}
+.viz svg{display:block;inline-size:100%;block-size:auto;overflow:visible}
+.viz text{font-size:13px;fill:var(--ink)}
+.viz .b{font-weight:600}
+.viz .q{fill:var(--ink-2)}
+.viz .s{font-size:12px}
+.viz .pa{fill:var(--paper)}
+.viz .ax{stroke:var(--ink-3);fill:none}
+.viz .ln{stroke:var(--sky);stroke-width:2.5;fill:none;stroke-dasharray:1}
+.viz :is(.bk,.dot){fill:var(--ink)}
+.viz .sk{fill:var(--sky)}
+.viz .g2{fill:var(--ink-3)}
+.viz .ho{fill:none;stroke:var(--ink-3)}
+.viz .mk{fill:none;stroke:var(--ink);stroke-width:2}
+.viz .k{transform-box:fill-box;transform-origin:50% 50%}
+.viz .gy{transform-origin:50% 100%}
+.viz .gt{transform-origin:50% 0}
+.viz .gx{transform-origin:0 50%}
+.glance{max-inline-size:36rem}
+.glance > div{display:grid;grid-template-columns:5.75rem minmax(0,1fr);column-gap:var(--s3);align-items:first baseline}
+.glance > div + div{margin-block-start:var(--s2)}
+.glance dt{font-size:.875rem;font-weight:450;color:var(--ink-2)}
+.glance .key{font-weight:600}
+.bs-tabs{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);margin-block:var(--s4) var(--s3)}
+.bs-tabs button{font:inherit;font-size:.9rem;color:var(--ink-2);background:none;border:0;border-block-end:1px solid var(--rule);padding:.5rem 0;text-decoration:none;cursor:pointer}
+.bs-tabs button[aria-pressed="true"]{color:var(--ink);font-weight:600;border-block-end:2px solid var(--sky)}
+.dp-row{display:grid;grid-template-columns:11rem minmax(0,1fr);align-items:center;gap:var(--s3);padding-block:var(--s2)}
+.dp-row input{inline-size:100%;accent-color:var(--sky)}
+.say{max-inline-size:36rem;min-block-size:3.2em;font-weight:600}
+.step,.dist{margin-block:var(--s4) var(--s5)}
+.dist .dp-row{max-inline-size:36rem;margin-block-start:var(--s3)}
+html:not(.js) .js-only{display:none}
+@media (max-width:40rem){.viz.big text{font-size:19px}}
+@media (max-width:30rem){.dp-row{grid-template-columns:1fr;gap:var(--s1)}}
+@media (max-width:63.99rem){.row > .viz{margin-block-start:var(--s4)}}
+@media (min-width:64rem){.row > .viz{align-self:start}}
+@media screen and (prefers-reduced-motion:no-preference){.viz .mk{transition:transform .7s var(--ease)}
+.rv .viz .k{transition:stroke-dashoffset 1.2s var(--ease),scale .6s var(--ease),opacity .4s linear}
+.rv .viz:not(.in) .dr{stroke-dashoffset:1}
+.rv .viz:not(.in) :is(.gy,.gt){scale:1 0}
+.rv .viz:not(.in) .gx{scale:0 1}
+.rv .viz:not(.in) .pp{scale:0}
+.rv .viz:not(.in) .fd{opacity:0}}

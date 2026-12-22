@@ -229,8 +229,23 @@ main .c > .copied{margin-block-start:0;margin-inline-start:var(--s2);color:var(-
 ::view-transition-group(header),::view-transition-group(margin-rule){animation:none}
 ::view-transition-old(margin-rule),::view-transition-new(margin-rule){animation:none}
 ::view-transition-group(nav-mark){animation-duration:280ms;animation-timing-function:var(--ease)}
-@keyframes vt-out{to{opacity:0}}
-@keyframes vt-in{from{opacity:0}}
+::view-transition-group(title){animation-duration:360ms;animation-timing-function:var(--ease)}
+::view-transition-old(title),::view-transition-new(title){block-size:auto;inline-size:auto;transform-origin:0 0;animation:360ms var(--ease) both tt-out}
+::view-transition-new(title){animation-name:tt-in}
+html:active-view-transition-type(fwd,back)::view-transition-old(root){animation-duration:160ms}
+html:active-view-transition-type(fwd,back)::view-transition-new(root){animation-duration:320ms}
+html:active-view-transition-type(fwd){--vo:-1.5rem;--vi:2.5rem;--to:2.2;--ti:.45}
+html:active-view-transition-type(back){--vo:1.5rem;--vi:-2.5rem;--to:.45;--ti:2.2}
+@keyframes vt-out{to{opacity:0;translate:var(--vo,0)}}
+@keyframes vt-in{from{opacity:0;translate:var(--vi,0)}}
+@keyframes tt-out{60%{opacity:0}
+to{opacity:0;scale:var(--to,1)}}
+@keyframes tt-in{from{opacity:0;scale:var(--ti,1)}}
+@media screen and (prefers-reduced-motion:no-preference){.rise > *{transition:opacity .5s var(--ease),translate .6s var(--ease)}
+.rise > :is(.f,.w){transition-delay:.1s}
+.rise::before{transform-origin:0 50%;transition:scale .8s var(--ease)}
+.rise:not(.in) > *{opacity:0;translate:0 1rem}
+.rise:not(.in)::before{scale:0 1}}
 @media (max-width:24.99rem){.fig,.fs,.fv,.mini dd,.display{white-space:normal}
 main{overflow-wrap:break-word}
 main a,main dd{overflow-wrap:anywhere}

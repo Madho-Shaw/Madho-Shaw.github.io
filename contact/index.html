@@ -22,10 +22,38 @@
 <link rel="icon" href="/assets/favicon.png?v=2" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
 <link rel="preload" href="/assets/fonts/plex-ddeef197.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=397e67e9">
+<link rel="stylesheet" href="/assets/site.css?v=12719a58">
 <link rel="preload" as="image" href="/assets/img/pop/contact-photo-cd8805fa.webp" type="image/webp" fetchpriority="high">
-<script>(function(d){d.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.dataset.theme=t;}catch(e){}setTimeout(function(){if(!d.dataset.ce)d.classList.add("seen")},4000);})(document.documentElement)</script>
-<script src="/assets/site.js?v=6786d71e" defer onerror="document.documentElement.classList.add('seen')"></script>
+<script>(function(d){d.classList.add("js","rv");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.dataset.theme=t;}catch(e){}setTimeout(function(){if(!d.dataset.ce)d.classList.add("seen");if(!d.dataset.rv)d.classList.remove("rv")},4000);})(document.documentElement);
+(function(){
+var path=function(u){return u?new URL(u,location.href).pathname:""};
+var order=function(p){return p==="/"?0:p==="/work/"?1:p.indexOf("/work/")===0?2:p==="/about/"?3:p==="/cv/"?4:5};
+var name=function(other,leaving,until){
+var here=order(location.pathname),there=order(other);
+if(there>2||here>2)return;
+var a=document.querySelector('main h3 a[href="'+other+'"]'),el=a&&a.closest("h3");
+if(!el&&leaving&&here===2&&there===2)el=document.querySelector('.onward a[href="'+other+'"]');
+if(!el&&here===2)el=document.querySelector("h1");
+if(!el)return;
+var r=el.getBoundingClientRect();
+if(r.bottom<0||r.top>innerHeight)return;
+el.style.viewTransitionName="title";
+var off=function(){el.style.viewTransitionName=""};
+until.then(off,off);
+};
+addEventListener("pageswap",function(e){
+var v=e.viewTransition,a=e.activation;
+if(v&&a&&a.entry&&a.entry.url)name(path(a.entry.url),true,v.finished);
+});
+addEventListener("pagereveal",function(e){
+var v=e.viewTransition,a=window.navigation&&navigation.activation;
+if(!v||!a||!a.from||!a.from.url)return;
+var p=path(a.from.url),x=order(p),y=order(location.pathname);
+if(v.types&&x!==y)v.types.add(y>x?"fwd":"back");
+name(p,false,v.ready);
+});
+})()</script>
+<script src="/assets/site.js?v=32ff95c6" defer onerror="document.documentElement.classList.add('seen');document.documentElement.classList.remove('rv')"></script>
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}},{"not":{"href_matches":"/itni-door/*"}},{"not":{"href_matches":"/kaggle-transcriber/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
