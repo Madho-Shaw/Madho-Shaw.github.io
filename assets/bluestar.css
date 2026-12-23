@@ -27,7 +27,7 @@ html:not(.js) .bs-cmp{display:none}
 .cc-c{background:color-mix(in srgb,var(--ink) 14%,var(--paper));color:var(--ink)}
 .cc-gap{border-block-end:2px solid var(--sky);font-weight:600;overflow:visible}
 html.js .cc .cc-seg,html.js .cc .cc-gap{inline-size:var(--w,0%)}
-@media (prefers-reduced-motion:no-preference){.bs-bar{transition:inline-size .6s cubic-bezier(.4,0,.2,1),inset-inline-start .6s cubic-bezier(.4,0,.2,1)}
+@media screen and (prefers-reduced-motion:no-preference){.bs-bar{transition:inline-size .6s cubic-bezier(.4,0,.2,1),inset-inline-start .6s cubic-bezier(.4,0,.2,1)}
 .bs-pair::before{transition:inset-inline-start .6s cubic-bezier(.4,0,.2,1)}
 .cc-seg,.cc-gap{transition:inline-size .9s cubic-bezier(.4,0,.2,1)}
 .cc-track + .cc-track > *{transition-delay:.5s}}

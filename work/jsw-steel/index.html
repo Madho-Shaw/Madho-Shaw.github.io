@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Should JSW Steel build a ₹26,000 crore plant? | Madho Shaw</title>
-<meta name="description" content="Our FAC211 group project, where I built the models: one JSW Steel board decision, followed through earnings quality, investment, financing and governance.">
+<meta name="description" content="Our FAC211 group project: one JSW Steel board decision, followed through earnings quality, investment, financing and governance.">
 <link rel="canonical" href="https://madho-shaw.github.io/work/jsw-steel/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Madho Shaw">
 <meta property="og:title" content="Should JSW Steel build a ₹26,000 crore plant?">
-<meta property="og:description" content="Our FAC211 group project, where I built the models: one JSW Steel board decision, followed through earnings quality, investment, financing and governance.">
+<meta property="og:description" content="Our FAC211 group project: one JSW Steel board decision, followed through earnings quality, investment, financing and governance.">
 <meta property="og:url" content="https://madho-shaw.github.io/work/jsw-steel/">
 <meta property="og:image" content="https://madho-shaw.github.io/assets/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,9 +22,9 @@
 <link rel="icon" href="/assets/favicon.png?v=2" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
 <link rel="preload" href="/assets/fonts/plex-ddeef197.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=12719a58">
-<link rel="stylesheet" href="/assets/charts.css?v=39a6861a">
-<script src="/assets/charts.js?v=39a6861a" defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=56f99944">
+<link rel="stylesheet" href="/assets/charts.css?v=768a53b3">
+<script src="/assets/charts.js?v=768a53b3" defer></script>
 <script>(function(d){d.classList.add("js","rv");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.dataset.theme=t;}catch(e){}setTimeout(function(){if(!d.dataset.ce)d.classList.add("seen");if(!d.dataset.rv)d.classList.remove("rv")},4000);})(document.documentElement);
 (function(){
 var path=function(u){return u?new URL(u,location.href).pathname:""};
@@ -83,8 +83,9 @@ name(p,false,v.ready);
 <div class="block">
 <div class="row g total answer"><p class="m">Our answer</p><p class="c"><strong>A conditional go:</strong> build only if EBITDA stays above the break-even of about ₹11,100&nbsp;a tonne, or if the bad case is under 20% likely. At 12% the plant paid. At our final WACC of 13.29%, building it all at once is worth <span class="nw">−₹859&nbsp;crore</span> on our own odds.</p><p class="f"><span class="fig">₹11,100<span class="u"> a tonne</span></span><span class="cap">break-even EBITDA at 13.29%, up from ₹9,994 at 12%</span></p></div>
 <dl class="ledger">
+<div class="row g"><dt class="m">Why it matters</dt><dd class="c">India's import duty on flat steel helped lift JSW's margin from ₹8,695&nbsp;a tonne in FY25 to ₹10,833 in FY26. It is due to end in April 2028, about two years before the plant opens, so the board was committing ₹26,000&nbsp;crore without knowing the margin it would earn.</dd></div>
+<div class="row g"><dt class="m">What it means</dt><dd class="c">The plant is a bet on steel margins, and the gain is thin. Counting the risks we found in its financing and governance was enough to turn the same cash flows from a gain into a loss.</dd></div>
 <div class="row g"><dt class="m">Team</dt><dd class="c">Group&nbsp;10, five of us</dd></div>
-<div class="row g"><dt class="m">My part</dt><dd class="c">I built the models and wrote the analysis.</dd></div>
 <div class="row g"><dt class="m">Course</dt><dd class="c">FAC211 Strategic Business Finance, Prof.&nbsp;Debarati Basu, September to December 2026.</dd></div>
 <div class="row g"><dt class="m">The brief</dt><dd class="c">Follow one listed company through the course's four modules, reporting, investing, financing and governance, with a graded entry for each, and update our view as the term went on.</dd></div>
 <div class="row g"><dt class="m">Data</dt><dd class="c">Public filings, exchange disclosures and news to November 2026, and CMIE Prowess IQ. Models in Excel.</dd></div>
@@ -131,7 +132,19 @@ name(p,false,v.ready);
 <div><dt>IRR</dt><dd>12.96%, against a 12% hurdle</dd></div>
 <div><dt>Break-even EBITDA</dt><dd>₹9,994&nbsp;a tonne</dd></div>
 </dl>
-<p>A 10% cost overrun wipes out the NPV.</p>
+<p>A 10% cost overrun wipes out the NPV. Even in the base case, the discounted cash flows only pay the plant back in its 24th year.</p>
+</div>
+</div>
+<div class="g">
+<div class="w build" data-build>
+<div class="bs-tabs no-print js-only" role="group" aria-label="Build the result up"><button type="button" aria-pressed="false" data-say="Bad margin: the import duty ends and EBITDA falls back to ₹8,695 a tonne. The plant loses money.">Bad case</button><button type="button" aria-pressed="false" data-say="Base: margins stay at the FY26 level of ₹10,833 a tonne. That just about makes up for the bad case.">Add base</button><button type="button" aria-pressed="false" data-say="Good: margins stay near ₹13,326 a tonne. Nearly all the value comes from here.">Add good</button><button type="button" aria-pressed="true" data-say="Added up: ₹1,569 crore, better than building in stages (−₹155 crore) or not building (zero).">Total</button></div>
+<p class="say no-print js-only" aria-live="polite">Added up: ₹1,569&nbsp;crore, better than building in stages (<span class="nw">−₹155&nbsp;crore</span>) or not building (zero).</p>
+<figure class="big viz">
+<figcaption>One good case in five carries the whole plant</figcaption>
+<svg viewBox="0 0 560 244" role="img" aria-label="Waterfall: the bad case takes away 878 crore, the base case adds 945, the good case adds 1,501, which leaves an expected 1,569 crore"><path d="M0 114.3H560" class="ax"/><g data-s="1"><rect x="10" y="114.3" width="108" height="48.3" class="g2 k gt d0"/><text x="64" y="180.6" class="b k fd d0" text-anchor="middle">−878</text><text x="64" y="214" class="b" text-anchor="middle">Bad margin</text><text x="64" y="236" class="q" text-anchor="middle">30% × −2,926</text></g><g data-s="2"><rect x="154" y="110.6" width="108" height="52" class="bk k gy d2"/><text x="208" y="102.6" class="b k fd d2" text-anchor="middle">+945</text><text x="208" y="214" class="b" text-anchor="middle">Base</text><text x="208" y="236" class="q" text-anchor="middle">50% × 1,890</text></g><g data-s="3"><rect x="298" y="28" width="108" height="82.6" class="bk k gy d4"/><text x="352" y="20" class="b k fd d4" text-anchor="middle">+1,501</text><text x="352" y="214" class="b" text-anchor="middle">Good</text><text x="352" y="236" class="q" text-anchor="middle">20% × 7,506</text></g><g data-s="4"><rect x="442" y="28" width="108" height="86.3" class="sk k gy d5"/><text x="496" y="20" class="b k fd d5" text-anchor="middle">1,569</text><text x="496" y="214" class="b" text-anchor="middle">Expected</text></g></svg>
+<p class="cap">Each bar is the odds times what the plant is worth in that case, in ₹ crore at a 12% WACC. Figures are rounded.</p>
+<p class="cap src">Source: our decision tree, Module 2. The odds are our own guesses.</p>
+</figure>
 </div>
 </div>
 <div class="row g verdict"><p class="m">What we concluded<br>29&nbsp;Oct 2026</p><p class="c">Go. Build the full 5&nbsp;MTPA now, not in two phases, and watch the import duty and steel margins.</p></div>
@@ -146,6 +159,14 @@ name(p,false,v.ready);
 <div class="flow g with-note">
 <p class="c">Counting half of the JSW JFE joint venture's debt<sup class="ref"><a href="#n2" aria-label="Note 2">2</a></sup> takes leverage from 1.81× to 2.22×. The dividend rises from ₹2.80 to ₹7.10 a share, debt-funded at the margin.</p>
 <p class="m note" id="n2"><span class="n">2</span>Half, because the plant is a 50:50 venture with JFE.</p>
+</div>
+<div class="g">
+<figure class="w big viz">
+<figcaption>If the import duty lapses, debt goes past JSW's own limit</figcaption>
+<svg viewBox="0 0 560 122" role="img" aria-label="Peak net debt to EBITDA: 1.36 if margins hold, 3.41 if the duty ends in 2028, 4.49 in a downturn, against a limit of 3.0"><text x="0" y="44">Margins hold</text><rect x="200" y="30" width="87.8" height="18" class="bk k gx d0"/><text x="294.8" y="44" class="b k fd d0">1.36×</text><text x="0" y="78">Duty ends in 2028</text><rect x="200" y="64" width="220.2" height="18" class="bk k gx d1"/><text x="427.2" y="78" class="b k fd d1">3.41×</text><text x="0" y="112">Downturn from FY27</text><rect x="200" y="98" width="290" height="18" class="bk k gx d2"/><text x="497" y="112" class="b k fd d2">4.49×</text><path d="M393.8 22V122" class="ln thin"/><text x="393.8" y="14" class="q" text-anchor="middle">limit 3.0×</text></svg>
+<p class="cap">Highest net debt to EBITDA from FY27 to FY31, paying from JSW's own cash first and then debt. Raising the ₹7,000&nbsp;crore of standby equity brings the middle case down to 3.05×.</p>
+<p class="cap src">Source: our stress test, Module 3</p>
+</figure>
 </div>
 <div class="row g verdict"><p class="m">What we concluded<br>15&nbsp;Nov 2026</p><p class="c">The financing fits a high-risk business on two conditions: stage the expansion and keep the equity raise as a standby, and disclose the joint-venture debt and the BMM Ispat valuation to minority shareholders.</p></div>
 </section>
@@ -177,6 +198,7 @@ name(p,false,v.ready);
 <figcaption>What the plant is worth in ₹ crore, as our WACC rose</figcaption>
 <svg viewBox="0 0 560 250" role="img" aria-label="Line falling from 1,569 crore at a 12% WACC to 218 at 12.68% and −859 at 13.29%"><path d="M0 142.4H560" class="ax"/><text x="560" y="136.4" class="q" text-anchor="end">pays</text><text x="0" y="158.4" class="q">loses</text><path d="M30 30 L290.4 126.8 L524 204" pathLength="1" class="ln k dr"/><circle cx="30" cy="30" r="4" class="dot k pp"/><text x="46" y="26" class="b k fd">1,569</text><text x="30" y="246" class="q" text-anchor="middle">12%</text><circle cx="290.4" cy="126.8" r="4" class="dot k pp"/><text x="306.4" y="122.8" class="b k fd">218</text><text x="290.4" y="246" class="q" text-anchor="middle">12.68%</text><circle cx="524" cy="204" r="4" class="dot k pp"/><text x="508" y="216" class="b k fd" text-anchor="end">−859</text><text x="524" y="246" class="q" text-anchor="middle">13.29%</text><circle r="9" class="mk" transform="translate(30 30)" data-mk="30,30;290.4,126.8;524,204"/></svg>
 <p class="cap">Same plant, same odds. Only the cost of capital changed.</p>
+<p class="cap src">Source: our model, Modules 2 to 4</p>
 </figure>
 </div>
 </div>
@@ -230,7 +252,7 @@ name(p,false,v.ready);
 <li><a href="/assets/Madho_Shaw_CV.pdf">Download CV</a></li>
 </ul>
 <div class="f">
-<p>Updated 22&nbsp;Dec 2026</p>
+<p>Updated 23&nbsp;Dec 2026</p>
 <p><button class="theme" type="button">Theme: system</button></p>
 </div>
 </footer>

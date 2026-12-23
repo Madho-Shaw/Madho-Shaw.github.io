@@ -1,7 +1,8 @@
 .viz{margin:0;max-inline-size:22rem}
 .viz.big{max-inline-size:36rem}
 .viz figcaption{color:var(--ink);margin-block-end:var(--s3);text-wrap:balance}
-.viz .cap{margin-block-start:var(--s2)}
+.viz .cap{margin-block-start:var(--s2);max-inline-size:36rem}
+.viz .src{margin-block-start:var(--s1)}
 .viz svg{display:block;inline-size:100%;block-size:auto;overflow:visible}
 .viz text{font-size:13px;fill:var(--ink)}
 .viz .b{font-weight:600}
@@ -10,6 +11,8 @@
 .viz .pa{fill:var(--paper)}
 .viz .ax{stroke:var(--ink-3);fill:none}
 .viz .ln{stroke:var(--sky);stroke-width:2.5;fill:none;stroke-dasharray:1}
+.viz .lk{stroke:var(--ink)}
+.viz .thin{stroke-width:2;stroke-dasharray:none}
 .viz :is(.bk,.dot){fill:var(--ink)}
 .viz .sk{fill:var(--sky)}
 .viz .g2{fill:var(--ink-3)}
@@ -19,6 +22,13 @@
 .viz .gy{transform-origin:50% 100%}
 .viz .gt{transform-origin:50% 0}
 .viz .gx{transform-origin:0 50%}
+.viz .gr{transform-origin:100% 50%}
+.viz .off{opacity:0}
+main .c > .viz{margin-block-start:var(--s5)}
+main .g > .w.viz,.build{margin-block:var(--s5)}
+.build .viz{margin-block-start:var(--s3)}
+@media print{.viz .off{opacity:1}
+.viz{break-inside:avoid}}
 .glance{max-inline-size:36rem}
 .glance > div{display:grid;grid-template-columns:5.75rem minmax(0,1fr);column-gap:var(--s3);align-items:first baseline}
 .glance > div + div{margin-block-start:var(--s2)}
@@ -41,6 +51,10 @@ html:not(.js) .js-only{display:none}
 .rv .viz .k{transition:stroke-dashoffset 1.2s var(--ease),scale .6s var(--ease),opacity .4s linear}
 .rv .viz:not(.in) .dr{stroke-dashoffset:1}
 .rv .viz:not(.in) :is(.gy,.gt){scale:1 0}
-.rv .viz:not(.in) .gx{scale:0 1}
+.viz [data-s]{transition:opacity .35s var(--ease)}
+.rv .viz :is(.d1,.d2){transition-delay:.2s}
+.rv .viz :is(.d3,.d4){transition-delay:.4s}
+.rv .viz .d5{transition-delay:.6s}
+.rv .viz:not(.in) :is(.gx,.gr){scale:0 1}
 .rv .viz:not(.in) .pp{scale:0}
 .rv .viz:not(.in) .fd{opacity:0}}
