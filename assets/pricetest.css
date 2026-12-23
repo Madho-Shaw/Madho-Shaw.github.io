@@ -1,0 +1,14 @@
+.pt output{font-weight:600;font-variant-numeric:tabular-nums}
+.pt-l{font-size:.9rem;color:var(--ink-2);margin-block:var(--s4) 0}
+.pt-l + .bs-tabs{margin-block:0 var(--s3)}
+.pt-out{margin-block:var(--s5) var(--s3);font-variant-numeric:tabular-nums}
+.pt .viz{margin-block-start:var(--s4)}
+.pt-time{max-inline-size:36rem;margin-block-end:var(--s5)}
+.pt-tr{position:relative;block-size:3.5rem}
+.pt-bar{position:absolute;inset-block-start:0;block-size:14px}
+.pt-bar.d{inset-inline-start:0;inline-size:10%;background:var(--sky)}
+.pt-bar.p{inset-inline-start:16.7%;inline-size:83.3%;background:var(--ink)}
+.pt-t{position:absolute;inset-block-start:var(--s5);font-size:.875rem}
+.pt-t.pl{inset-inline-start:16.7%}
+.pt-lim{padding-inline-start:var(--s4)}
+.pt-tab{margin-block-start:var(--s5)}

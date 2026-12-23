@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try to break this steel plant | Madho Shaw</title>
+<meta name="description" content="Cut the price of steel and see what JSW Steel's new ₹26,000 crore plant is worth in our model.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F6F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.png?v=2" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+<link rel="preload" href="/assets/fonts/plex-ddeef197.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=12719a58">
+<link rel="stylesheet" href="/assets/charts.css?v=39a6861a">
+<script src="/assets/charts.js?v=39a6861a" defer></script>
+<link rel="stylesheet" href="/assets/pricetest.css?v=583470ac">
+<script src="/assets/pricetest.js?v=583470ac" defer></script>
+<script>(function(d){d.classList.add("js","rv");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.dataset.theme=t;}catch(e){}setTimeout(function(){if(!d.dataset.ce)d.classList.add("seen");if(!d.dataset.rv)d.classList.remove("rv")},4000);})(document.documentElement);
+(function(){
+var path=function(u){return u?new URL(u,location.href).pathname:""};
+var order=function(p){return p==="/"?0:p==="/work/"?1:p.indexOf("/work/")===0?2:p==="/about/"?3:p==="/cv/"?4:5};
+var name=function(other,leaving,until){
+var here=order(location.pathname),there=order(other);
+if(there>2||here>2)return;
+var a=document.querySelector('main h3 a[href="'+other+'"]'),el=a&&a.closest("h3");
+if(!el&&leaving&&here===2&&there===2)el=document.querySelector('.onward a[href="'+other+'"]');
+if(!el&&here===2)el=document.querySelector("h1");
+if(!el)return;
+var r=el.getBoundingClientRect();
+if(r.bottom<0||r.top>innerHeight)return;
+el.style.viewTransitionName="title";
+var off=function(){el.style.viewTransitionName=""};
+until.then(off,off);
+};
+addEventListener("pageswap",function(e){
+var v=e.viewTransition,a=e.activation;
+if(v&&a&&a.entry&&a.entry.url)name(path(a.entry.url),true,v.finished);
+});
+addEventListener("pagereveal",function(e){
+var v=e.viewTransition,a=window.navigation&&navigation.activation;
+if(!v||!a||!a.from||!a.from.url)return;
+var p=path(a.from.url),x=order(p),y=order(location.pathname);
+if(v.types&&x!==y)v.types.add(y>x?"fwd":"back");
+name(p,false,v.ready);
+});
+})()</script>
+<script src="/assets/site.js?v=32ff95c6" defer onerror="document.documentElement.classList.add('seen');document.documentElement.classList.remove('rv')"></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}},{"not":{"href_matches":"/itni-door/*"}},{"not":{"href_matches":"/kaggle-transcriber/*"}}]},"eagerness":"moderate"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page" id="top">
+<div class="margin-rule" aria-hidden="true"></div>
+<header class="site-head g">
+<a class="home m" href="/">Madho Shaw</a>
+<nav class="nav c" aria-label="Main">
+<a href="/work/" data-t="Work" aria-current="true"><span class="w">Work<span class="nav-mark" aria-hidden="true"></span></span></a>
+<a href="/about/" data-t="About"><span class="w">About</span></a>
+<a href="/cv/" data-t="CV"><span class="w">CV</span></a>
+<a href="/contact/" data-t="Contact"><span class="w">Contact</span></a>
+</nav>
+</header>
+<main id="main" class="case">
+<div class="head g">
+<p class="m no-print"><a href="/work/jsw-steel/">The JSW project</a></p>
+<div class="c">
+<p class="kicker small muted">JSW Steel, Vijayanagar expansion</p>
+<h1>Try to break this steel plant</h1>
+<p class="lede">JSW is spending ₹26,000&nbsp;crore on a plant that should start selling around FY31. The safeguard duty on steel imports ends in April 2028. Cut the price of steel and see what is left.</p>
+</div>
+</div>
+
+<section class="sec" aria-labelledby="test">
+<div class="sec-head g"><h2 class="c" id="test">Cut the price</h2></div>
+<div class="g">
+<div class="c js-only pt" data-pt>
+<div class="dp-row"><label for="pt-cut">Steel price falls by <output class="b" for="pt-cut" data-o="cut">0.0%</output></label><input id="pt-cut" type="range" min="0" max="8" step="0.1" value="0"></div>
+<p class="pt-l" id="pt-ml">Margin before the cut, EBITDA a tonne</p>
+<div class="bs-tabs" role="group" aria-labelledby="pt-ml" data-g="m">
+<button type="button" data-v="10833" aria-pressed="true">₹10,833 (FY26)</button>
+<button type="button" data-v="13325.737" aria-pressed="false">₹13,326 (Q2 FY27)</button>
+</div>
+<p class="pt-l" id="pt-wl">Cost of capital</p>
+<div class="bs-tabs" role="group" aria-labelledby="pt-wl" data-g="w">
+<button type="button" data-v="0.12" aria-pressed="true">12% (our first)</button>
+<button type="button" data-v="0.132914817" aria-pressed="false">13.29% (our final)</button>
+</div>
+<p class="pt-out"><span class="fig" data-o="npv"></span><span class="cap">what the plant is worth today (NPV)</span></p>
+<p class="say" role="status" data-o="say"></p>
+<figure class="viz big">
+<figcaption>Plant value as the steel price falls, in ₹ crore</figcaption>
+<svg viewBox="0 0 560 250" role="img" aria-label="Line chart of plant value against the cut in steel price" data-svg></svg>
+<p class="cap">The dashed line at 6% is the price cut in CSEP's study, which would bring Indian steel level with Japanese prices.</p>
+</figure>
+</div>
+</div>
+<div class="flow g pt-tab">
+<div class="c">
+<div class="tbl" role="region" tabindex="0" aria-label="Plant value at three price cuts, scrolls sideways">
+<table>
+<caption>Plant value in ₹ crore at three price cuts</caption>
+<thead><tr><th scope="col">Starting margin and rate</th><th scope="col">No cut</th><th scope="col">2% cut</th><th scope="col">6% cut</th></tr></thead>
+<tbody>
+<tr><th scope="row">₹10,833, 12%</th><td>1,890</td><td>−810</td><td>−6,220</td></tr>
+<tr><th scope="row">₹10,833, 13.29%</th><td>−580</td><td>−2,910</td><td>−7,570</td></tr>
+<tr><th scope="row">₹13,326, 12%</th><td>7,510</td><td>4,800</td><td>−600</td></tr>
+<tr><th scope="row">₹13,326, 13.29%</th><td>4,260</td><td>1,930</td><td>−2,730</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="dates">
+<div class="sec-head g"><h2 class="c" id="dates">The dates do not meet</h2></div>
+<div class="g"><div class="c">
+<div class="pt-time" role="img" aria-label="The safeguard duty runs from April 2025 to April 2028. The plant runs in our model from FY31 to FY55.">
+<div class="pt-tr"><span class="pt-bar d"></span><span class="pt-t dt">Duty, Apr 2025 to Apr 2028</span></div>
+<div class="pt-tr"><span class="pt-bar p"></span><span class="pt-t pl">Plant sells, FY31 to FY55</span></div>
+</div>
+<p>On current rules, the plant does not sell a single tonne under this duty. If the FY26 margin holds for the first years and then drops to the FY25 level, it has to hold for 10 of the 25 years for the plant to pay at 12%.</p>
+</div></div>
+</section>
+
+<section class="sec" aria-labelledby="limits">
+<div class="sec-head g"><h2 class="c" id="limits">Where this can be wrong</h2></div>
+<div class="g"><div class="c">
+<ul class="pt-lim">
+<li>This is one plant and one model, not the whole industry.</li>
+<li>We take ₹60,000 of revenue a tonne, and the full price cut comes out of the margin. If iron ore or coal gets cheaper too, the damage is smaller.</li>
+<li>The cut starts in the first year and stays for all 25 years. Prices and costs otherwise rise 3% a year.</li>
+<li>Only the safeguard duty ends in April 2028. The basic import duty and the quality control orders are separate, and the safeguard duty can be extended.</li>
+</ul>
+<p class="small muted">Sources: JSW Steel press releases of 14&nbsp;May and 23 October 2026, Ministry of Finance Notification 02/2025-Customs (SG), and CSEP Working Paper 124, September 2026, for the 6% cut. The plant model is from FAC211 Strategic Business Finance, Group&nbsp;10: Abhinaya Arunachalam, Sukriti Gupta, Tanya Bansal, Sanyukta Agarwal and me. I built the models, and added this price test after the course. It is not investment advice.</p>
+</div></div>
+</section>
+<div class="onward">
+<div class="row g"><p class="c nx">Read: <a href="/work/jsw-steel/">Should JSW Steel build a ₹26,000&nbsp;crore plant?</a></p></div>
+<div class="row g"><p class="c">Think the model is wrong? Email me at <a href="mailto:ms782@snu.edu.in?subject=JSW%20price%20test">ms782@snu.edu.in</a>.</p></div>
+</div>
+</main>
+<footer class="site-foot g">
+<p class="m">Madho Shaw</p>
+<ul class="c inline">
+<li><a href="mailto:ms782@snu.edu.in">ms782@snu.edu.in</a></li>
+<li><a href="https://www.linkedin.com/in/madho-shaw-433198322">LinkedIn</a></li>
+<li><a href="/assets/Madho_Shaw_CV.pdf">Download CV</a></li>
+</ul>
+<div class="f">
+<p>Updated 22&nbsp;Dec 2026</p>
+<p><button class="theme" type="button">Theme: system</button></p>
+</div>
+</footer>
+</div>
+</body>
+</html>
