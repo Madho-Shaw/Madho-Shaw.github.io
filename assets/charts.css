@@ -10,19 +10,14 @@
 .viz .s{font-size:12px}
 .viz .pa{fill:var(--paper)}
 .viz .ax{stroke:var(--ink-3);fill:none}
-.viz .ln{stroke:var(--sky);stroke-width:2.5;fill:none;stroke-dasharray:1}
+.viz .ln{stroke:var(--sky);stroke-width:2.5;fill:none}
 .viz .lk{stroke:var(--ink)}
-.viz .thin{stroke-width:2;stroke-dasharray:none}
+.viz .thin{stroke-width:2}
 .viz :is(.bk,.dot){fill:var(--ink)}
 .viz .sk{fill:var(--sky)}
 .viz .g2{fill:var(--ink-3)}
 .viz .ho{fill:none;stroke:var(--ink-3)}
 .viz .mk{fill:none;stroke:var(--ink);stroke-width:2}
-.viz .k{transform-box:fill-box;transform-origin:50% 50%}
-.viz .gy{transform-origin:50% 100%}
-.viz .gt{transform-origin:50% 0}
-.viz .gx{transform-origin:0 50%}
-.viz .gr{transform-origin:100% 50%}
 .viz .off{opacity:0}
 main .c > .viz{margin-block-start:var(--s5)}
 main .g > .w.viz,.build{margin-block:var(--s5)}
@@ -47,14 +42,10 @@ html:not(.js) .js-only{display:none}
 @media (max-width:30rem){.dp-row{grid-template-columns:1fr;gap:var(--s1)}}
 @media (max-width:63.99rem){.row > .viz{margin-block-start:var(--s4)}}
 @media (min-width:64rem){.row > .viz{align-self:start}}
-@media screen and (prefers-reduced-motion:no-preference){.viz .mk{transition:transform .7s var(--ease)}
-.rv .viz .k{transition:stroke-dashoffset 1.2s var(--ease),scale .6s var(--ease),opacity .4s linear}
-.rv .viz:not(.in) .dr{stroke-dashoffset:1}
-.rv .viz:not(.in) :is(.gy,.gt){scale:1 0}
-.viz [data-s]{transition:opacity .35s var(--ease)}
-.rv .viz :is(.d1,.d2){transition-delay:.2s}
-.rv .viz :is(.d3,.d4){transition-delay:.4s}
-.rv .viz .d5{transition-delay:.6s}
-.rv .viz:not(.in) :is(.gx,.gr){scale:0 1}
-.rv .viz:not(.in) .pp{scale:0}
-.rv .viz:not(.in) .fd{opacity:0}}
+@media screen and (prefers-reduced-motion:no-preference){.viz .mk{transition:transform .4s var(--ease)}
+.viz [data-s]{transition:opacity .3s linear}
+.viz .dw{overflow:hidden;margin:calc(-1 * var(--s4))}
+.viz .di{padding:var(--s4)}
+.rv .viz :is(.dw,.di){transition:transform .6s var(--ease)}
+.rv .viz:not(.in) .dw{transform:translateX(-100%)}
+.rv .viz:not(.in) .di{transform:translateX(100%)}}
